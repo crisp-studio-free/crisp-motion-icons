@@ -1,0 +1,41 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "lock",
+  "type": "registry:ui",
+  "title": "MotionLock — Lock",
+  "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The shackle snaps down into the body and the keyhole blinks.",
+  "author": "CS Crisp Studio",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [],
+  "categories": [
+    "motion-icons",
+    "auth-security"
+  ],
+  "files": [
+    {
+      "path": "src/react/lock.tsx",
+      "type": "registry:ui",
+      "target": "components/motion-icons/lock.tsx",
+      "content": "import type { SVGProps } from 'react';\n\n/** Available with every license — one of the 15 free Crisp Motion Icons. */\nexport interface MotionLockProps extends Omit<SVGProps<SVGSVGElement>, 'children' | 'viewBox'> {\n  /** Rendered width and height in pixels (default 24). */\n  size?: number | string;\n  /** Stroke width on the 24×24 grid (default 1.5). */\n  strokeWidth?: number;\n  /** \"hover\" plays the motion while hovered; \"loop\" plays it continuously. */\n  trigger?: 'hover' | 'loop';\n}\n\nconst css = `.cmi-lock .cmi-s0{transform-box:view-box;transform-origin:12px 15.5px}\n.cmi-lock:hover .cmi-s1,.cmi-lock[data-motion=loop] .cmi-s1{animation:cmi-lock-lock 2s cubic-bezier(.5,0,.3,1) 0s infinite normal both}\n.cmi-lock:hover .cmi-s0,.cmi-lock[data-motion=loop] .cmi-s0{animation:cmi-lock-thunk 2s cubic-bezier(.22,1,.36,1) 0s infinite normal}\n.cmi-lock:hover .cmi-s2,.cmi-lock[data-motion=loop] .cmi-s2{animation:cmi-lock-blink 2s linear 0s infinite normal}\n.cmi-lock:hover .cmi-s3,.cmi-lock[data-motion=loop] .cmi-s3{animation:cmi-lock-blink 2s linear 0s infinite normal}\n@keyframes cmi-lock-lock{0%{transform:translateY(-1.8px)}30%{transform:translateY(-1.8px)}48%{transform:translateY(.4px)}60%{transform:translateY(0)}72%{transform:translateY(.2px)}85%,100%{transform:translateY(0)}}\n@keyframes cmi-lock-thunk{0%,42%{transform:scale(1)}54%{transform:scale(1.035)}66%,100%{transform:scale(1)}}\n@keyframes cmi-lock-blink{0%,55%{opacity:1}65%{opacity:.3}75%{opacity:1}85%{opacity:.3}95%,100%{opacity:1}}\n@media (prefers-reduced-motion:reduce){.cmi-lock *{animation:none!important}}`;\n\n/**\n * Lock — The shackle snaps down into the body and the keyhole blinks.\n */\nexport function MotionLock({ size = 24, strokeWidth = 1.5, trigger = 'hover', className, ...props }: MotionLockProps) {\n  const labelled = Boolean(props['aria-label'] || props['aria-labelledby']);\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      className={['cmi', 'cmi-lock', className].filter(Boolean).join(' ')}\n      data-motion={trigger}\n      aria-hidden={labelled ? undefined : true}\n      {...props}\n    >\n      <style>{css}</style>\n      <rect className=\"cmi-s0\" x=\"4.5\" y=\"10.5\" width=\"15\" height=\"10\" rx=\"2.8\"/>\n      <path className=\"cmi-s1\" d=\"M8 10.5V7.8a4 4 0 0 1 8 0v2.7\"/>\n      <circle className=\"cmi-s2\" cx=\"12\" cy=\"14.3\" r=\"1.15\"/>\n      <path className=\"cmi-s3\" d=\"M12 15.5v1.9\"/>\n    </svg>\n  );\n}\n\nexport default MotionLock;\n"
+    }
+  ],
+  "meta": {
+    "tier": "free",
+    "category": "auth-security",
+    "categoryName": "Auth & Security",
+    "tags": [
+      "lock",
+      "padlock",
+      "security",
+      "password",
+      "private",
+      "secure",
+      "access",
+      "privacy"
+    ],
+    "motion": "The shackle snaps down into the body and the keyhole blinks.",
+    "component": "MotionLock"
+  }
+}

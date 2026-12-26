@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "crisp-motion-icons": {
+      "command": "node",
+      "args": [
+        "/Users/you/crisp-motion-icons/mcp/server.mjs"
+      ]
+    }
+  }
+}

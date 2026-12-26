@@ -1,0 +1,41 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "key",
+  "type": "registry:ui",
+  "title": "MotionKey — Key",
+  "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The key turns on its bow as if opening a lock and springs back.",
+  "author": "CS Crisp Studio",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [],
+  "categories": [
+    "motion-icons",
+    "auth-security"
+  ],
+  "files": [
+    {
+      "path": "src/react/key.tsx",
+      "type": "registry:ui",
+      "target": "components/motion-icons/key.tsx",
+      "content": "import type { SVGProps } from 'react';\n\n/** Available with every license — one of the 15 free Crisp Motion Icons. */\nexport interface MotionKeyProps extends Omit<SVGProps<SVGSVGElement>, 'children' | 'viewBox'> {\n  /** Rendered width and height in pixels (default 24). */\n  size?: number | string;\n  /** Stroke width on the 24×24 grid (default 1.5). */\n  strokeWidth?: number;\n  /** \"hover\" plays the motion while hovered; \"loop\" plays it continuously. */\n  trigger?: 'hover' | 'loop';\n}\n\nconst css = `.cmi-key .cmi-s0{transform-box:view-box;transform-origin:7.1px 16.9px;stroke-dasharray:1}\n.cmi-key .cmi-s1{transform-box:view-box;transform-origin:7.1px 16.9px}\n.cmi-key .cmi-s2{transform-box:view-box;transform-origin:7.1px 16.9px}\n.cmi-key .cmi-s3{transform-box:view-box;transform-origin:7.1px 16.9px}\n.cmi-key .cmi-s4{transform-box:view-box;transform-origin:7.1px 16.9px}\n.cmi-key:hover .cmi-s0,.cmi-key[data-motion=loop] .cmi-s0{animation:cmi-key-turn-draw 2.2s cubic-bezier(.45,.05,.25,1) 0s infinite normal both}\n.cmi-key:hover .cmi-s1,.cmi-key[data-motion=loop] .cmi-s1{animation:cmi-key-turn 2.2s cubic-bezier(.45,.05,.25,1) 0s infinite normal}\n.cmi-key:hover .cmi-s2,.cmi-key[data-motion=loop] .cmi-s2{animation:cmi-key-turn 2.2s cubic-bezier(.45,.05,.25,1) 0s infinite normal}\n.cmi-key:hover .cmi-s3,.cmi-key[data-motion=loop] .cmi-s3{animation:cmi-key-turn 2.2s cubic-bezier(.45,.05,.25,1) 0s infinite normal}\n.cmi-key:hover .cmi-s4,.cmi-key[data-motion=loop] .cmi-s4{animation:cmi-key-turn 2.2s cubic-bezier(.45,.05,.25,1) 0s infinite normal}\n@keyframes cmi-key-turn-draw{0%{stroke-dashoffset:1;transform:rotate(0)}20%{stroke-dashoffset:0;transform:rotate(0)}50%{transform:rotate(-32deg)}68%{transform:rotate(10deg)}82%{transform:rotate(-4deg)}100%{stroke-dashoffset:0;transform:rotate(0)}}\n@keyframes cmi-key-turn{0%,20%{transform:rotate(0)}50%{transform:rotate(-32deg)}68%{transform:rotate(10deg)}82%{transform:rotate(-4deg)}100%{transform:rotate(0)}}\n@media (prefers-reduced-motion:reduce){.cmi-key *{animation:none!important}}`;\n\n/**\n * Key — The key turns on its bow as if opening a lock and springs back.\n */\nexport function MotionKey({ size = 24, strokeWidth = 1.5, trigger = 'hover', className, ...props }: MotionKeyProps) {\n  const labelled = Boolean(props['aria-label'] || props['aria-labelledby']);\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      className={['cmi', 'cmi-key', className].filter(Boolean).join(' ')}\n      data-motion={trigger}\n      aria-hidden={labelled ? undefined : true}\n      {...props}\n    >\n      <style>{css}</style>\n      <circle className=\"cmi-s0\" pathLength=\"1\" cx=\"7.1\" cy=\"16.9\" r=\"4.2\"/>\n      <circle className=\"cmi-s1\" cx=\"7.1\" cy=\"16.9\" r=\"1.1\"/>\n      <path className=\"cmi-s2\" d=\"M10.1 13.9 20.2 3.8\"/>\n      <path className=\"cmi-s3\" d=\"M16.4 7.6l2.3 2.3\"/>\n      <path className=\"cmi-s4\" d=\"M18.7 5.3l2.1 2.1\"/>\n    </svg>\n  );\n}\n\nexport default MotionKey;\n"
+    }
+  ],
+  "meta": {
+    "tier": "free",
+    "category": "auth-security",
+    "categoryName": "Auth & Security",
+    "tags": [
+      "key",
+      "password",
+      "access",
+      "login",
+      "security",
+      "unlock",
+      "credential",
+      "passkey"
+    ],
+    "motion": "The key turns on its bow as if opening a lock and springs back.",
+    "component": "MotionKey"
+  }
+}

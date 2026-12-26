@@ -1,0 +1,41 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "credit-card",
+  "type": "registry:ui",
+  "title": "MotionCreditCard — Credit Card",
+  "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The card dips, springs back and a highlight sweeps along its stripe.",
+  "author": "CS Crisp Studio",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [],
+  "categories": [
+    "motion-icons",
+    "billing-payments"
+  ],
+  "files": [
+    {
+      "path": "src/react/credit-card.tsx",
+      "type": "registry:ui",
+      "target": "components/motion-icons/credit-card.tsx",
+      "content": "import type { SVGProps } from 'react';\n\n/** Available with every license — one of the 15 free Crisp Motion Icons. */\nexport interface MotionCreditCardProps extends Omit<SVGProps<SVGSVGElement>, 'children' | 'viewBox'> {\n  /** Rendered width and height in pixels (default 24). */\n  size?: number | string;\n  /** Stroke width on the 24×24 grid (default 1.5). */\n  strokeWidth?: number;\n  /** \"hover\" plays the motion while hovered; \"loop\" plays it continuously. */\n  trigger?: 'hover' | 'loop';\n}\n\nconst css = `.cmi-credit-card .cmi-s0{transform-box:view-box;transform-origin:12px 12px}\n.cmi-credit-card .cmi-s1{stroke-dasharray:1}\n.cmi-credit-card:hover .cmi-s0,.cmi-credit-card[data-motion=loop] .cmi-s0{animation:cmi-credit-card-tap 2.2s cubic-bezier(.22,1,.36,1) 0s infinite normal}\n.cmi-credit-card:hover .cmi-s1,.cmi-credit-card[data-motion=loop] .cmi-s1{animation:cmi-credit-card-shine 2.2s cubic-bezier(.3,.6,.2,1) 0.15s infinite normal}\n.cmi-credit-card:hover .cmi-s2,.cmi-credit-card[data-motion=loop] .cmi-s2{animation:cmi-credit-card-sig 2.2s cubic-bezier(.22,1,.36,1) 0s infinite normal}\n.cmi-credit-card:hover .cmi-s3,.cmi-credit-card[data-motion=loop] .cmi-s3{animation:cmi-credit-card-sig 2.2s cubic-bezier(.22,1,.36,1) 0.12s infinite normal}\n@keyframes cmi-credit-card-tap{0%{transform:translateY(0) scale(1)}20%{transform:translateY(.9px) scale(.975)}42%{transform:translateY(-.5px) scale(1.01)}60%,100%{transform:translateY(0) scale(1)}}\n@keyframes cmi-credit-card-shine{0%{stroke-dasharray:.18 .82;stroke-dashoffset:.18}55%,100%{stroke-dasharray:.18 .82;stroke-dashoffset:-1}}\n@keyframes cmi-credit-card-sig{0%,30%{opacity:.35}45%{opacity:1}70%{opacity:.35}85%,100%{opacity:1}}\n@media (prefers-reduced-motion:reduce){.cmi-credit-card *{animation:none!important}}`;\n\n/**\n * Credit Card — The card dips, springs back and a highlight sweeps along its stripe.\n */\nexport function MotionCreditCard({ size = 24, strokeWidth = 1.5, trigger = 'hover', className, ...props }: MotionCreditCardProps) {\n  const labelled = Boolean(props['aria-label'] || props['aria-labelledby']);\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      className={['cmi', 'cmi-credit-card', className].filter(Boolean).join(' ')}\n      data-motion={trigger}\n      aria-hidden={labelled ? undefined : true}\n      {...props}\n    >\n      <style>{css}</style>\n      <rect className=\"cmi-s0\" x=\"2.6\" y=\"5\" width=\"18.8\" height=\"14\" rx=\"2.8\"/>\n      <path className=\"cmi-s1\" pathLength=\"1\" d=\"M2.6 9.5h18.8\"/>\n      <path className=\"cmi-s2\" d=\"M6.5 14.5h4\"/>\n      <path className=\"cmi-s3\" d=\"M14.5 14.5h3\"/>\n    </svg>\n  );\n}\n\nexport default MotionCreditCard;\n"
+    }
+  ],
+  "meta": {
+    "tier": "free",
+    "category": "billing-payments",
+    "categoryName": "Billing & Payments",
+    "tags": [
+      "credit card",
+      "payment",
+      "card",
+      "billing",
+      "checkout",
+      "finance",
+      "pay",
+      "banking"
+    ],
+    "motion": "The card dips, springs back and a highlight sweeps along its stripe.",
+    "component": "MotionCreditCard"
+  }
+}

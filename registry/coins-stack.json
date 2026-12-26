@@ -1,0 +1,41 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "coins-stack",
+  "type": "registry:ui",
+  "title": "MotionCoinsStack — Coins Stack",
+  "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The back coin drops into place and the front coin flips on its edge.",
+  "author": "CS Crisp Studio",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [],
+  "categories": [
+    "motion-icons",
+    "billing-payments"
+  ],
+  "files": [
+    {
+      "path": "src/react/coins-stack.tsx",
+      "type": "registry:ui",
+      "target": "components/motion-icons/coins-stack.tsx",
+      "content": "import type { SVGProps } from 'react';\n\n/** Available with every license — one of the 15 free Crisp Motion Icons. */\nexport interface MotionCoinsStackProps extends Omit<SVGProps<SVGSVGElement>, 'children' | 'viewBox'> {\n  /** Rendered width and height in pixels (default 24). */\n  size?: number | string;\n  /** Stroke width on the 24×24 grid (default 1.5). */\n  strokeWidth?: number;\n  /** \"hover\" plays the motion while hovered; \"loop\" plays it continuously. */\n  trigger?: 'hover' | 'loop';\n}\n\nconst css = `.cmi-coins-stack .cmi-s1{transform-box:view-box;transform-origin:10px 14px}\n.cmi-coins-stack .cmi-s2{transform-box:view-box;transform-origin:10px 14px}\n.cmi-coins-stack:hover .cmi-s0,.cmi-coins-stack[data-motion=loop] .cmi-s0{animation:cmi-coins-stack-drop 2.2s cubic-bezier(.34,1.4,.5,1) 0s infinite normal both}\n.cmi-coins-stack:hover .cmi-s1,.cmi-coins-stack[data-motion=loop] .cmi-s1{animation:cmi-coins-stack-flip 2.2s cubic-bezier(.45,.05,.25,1) 0.15s infinite normal}\n.cmi-coins-stack:hover .cmi-s2,.cmi-coins-stack[data-motion=loop] .cmi-s2{animation:cmi-coins-stack-flip 2.2s cubic-bezier(.45,.05,.25,1) 0.15s infinite normal}\n@keyframes cmi-coins-stack-drop{0%{transform:translateY(-2px);opacity:0}40%{transform:translateY(0);opacity:1}55%{transform:translateY(.4px)}70%,100%{transform:translateY(0);opacity:1}}\n@keyframes cmi-coins-stack-flip{0%,12%{transform:scaleX(1)}34%{transform:scaleX(-1)}56%{transform:scaleX(1)}100%{transform:scaleX(1)}}\n@media (prefers-reduced-motion:reduce){.cmi-coins-stack *{animation:none!important}}`;\n\n/**\n * Coins Stack — The back coin drops into place and the front coin flips on its edge.\n */\nexport function MotionCoinsStack({ size = 24, strokeWidth = 1.5, trigger = 'hover', className, ...props }: MotionCoinsStackProps) {\n  const labelled = Boolean(props['aria-label'] || props['aria-labelledby']);\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      className={['cmi', 'cmi-coins-stack', className].filter(Boolean).join(' ')}\n      data-motion={trigger}\n      aria-hidden={labelled ? undefined : true}\n      {...props}\n    >\n      <style>{css}</style>\n      <path className=\"cmi-s0\" d=\"M10.09 7.8A5.2 5.2 0 1 1 16.17 14.56\"/>\n      <circle className=\"cmi-s1\" cx=\"10\" cy=\"14\" r=\"6.2\"/>\n      <circle className=\"cmi-s2\" cx=\"10\" cy=\"14\" r=\"2.8\"/>\n    </svg>\n  );\n}\n\nexport default MotionCoinsStack;\n"
+    }
+  ],
+  "meta": {
+    "tier": "free",
+    "category": "billing-payments",
+    "categoryName": "Billing & Payments",
+    "tags": [
+      "coins",
+      "money",
+      "stack",
+      "currency",
+      "finance",
+      "savings",
+      "payment",
+      "cash"
+    ],
+    "motion": "The back coin drops into place and the front coin flips on its edge.",
+    "component": "MotionCoinsStack"
+  }
+}

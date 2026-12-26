@@ -1,0 +1,41 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "shield-check",
+  "type": "registry:ui",
+  "title": "MotionShieldCheck — Shield Check",
+  "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The shield draws, pulses for protection and the check mark lands inside.",
+  "author": "CS Crisp Studio",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [],
+  "categories": [
+    "motion-icons",
+    "auth-security"
+  ],
+  "files": [
+    {
+      "path": "src/react/shield-check.tsx",
+      "type": "registry:ui",
+      "target": "components/motion-icons/shield-check.tsx",
+      "content": "import type { SVGProps } from 'react';\n\n/** Available with every license — one of the 15 free Crisp Motion Icons. */\nexport interface MotionShieldCheckProps extends Omit<SVGProps<SVGSVGElement>, 'children' | 'viewBox'> {\n  /** Rendered width and height in pixels (default 24). */\n  size?: number | string;\n  /** Stroke width on the 24×24 grid (default 1.5). */\n  strokeWidth?: number;\n  /** \"hover\" plays the motion while hovered; \"loop\" plays it continuously. */\n  trigger?: 'hover' | 'loop';\n}\n\nconst css = `.cmi-shield-check .cmi-s0{transform-box:view-box;transform-origin:12px 11.5px;stroke-dasharray:1}\n.cmi-shield-check .cmi-s1{stroke-dasharray:1}\n.cmi-shield-check:hover .cmi-s0,.cmi-shield-check[data-motion=loop] .cmi-s0{animation:cmi-shield-check-shield 2.2s cubic-bezier(.22,1,.36,1) 0s infinite normal both}\n.cmi-shield-check:hover .cmi-s1,.cmi-shield-check[data-motion=loop] .cmi-s1{animation:cmi-shield-check-check 2.2s cubic-bezier(.22,1,.36,1) 0s infinite normal both}\n@keyframes cmi-shield-check-shield{0%{stroke-dashoffset:1;transform:scale(1)}45%{stroke-dashoffset:0;transform:scale(1)}58%{transform:scale(1.06)}78%,100%{stroke-dashoffset:0;transform:scale(1)}}\n@keyframes cmi-shield-check-check{0%{stroke-dashoffset:1}40%{stroke-dashoffset:1}70%,100%{stroke-dashoffset:0}}\n@media (prefers-reduced-motion:reduce){.cmi-shield-check *{animation:none!important}}`;\n\n/**\n * Shield Check — The shield draws, pulses for protection and the check mark lands inside.\n */\nexport function MotionShieldCheck({ size = 24, strokeWidth = 1.5, trigger = 'hover', className, ...props }: MotionShieldCheckProps) {\n  const labelled = Boolean(props['aria-label'] || props['aria-labelledby']);\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      className={['cmi', 'cmi-shield-check', className].filter(Boolean).join(' ')}\n      data-motion={trigger}\n      aria-hidden={labelled ? undefined : true}\n      {...props}\n    >\n      <style>{css}</style>\n      <path className=\"cmi-s0\" pathLength=\"1\" d=\"M12 3.2c-2 1.5-4.4 2.4-7 2.6-.4 0-.7.3-.7.7v5.4c0 4.7 3 7.9 7.2 9.2.3.1.5.1.8 0 4.2-1.3 7.2-4.5 7.2-9.2V6.5c0-.4-.3-.7-.7-.7-2.6-.2-5-1.1-7-2.6Z\"/>\n      <path className=\"cmi-s1\" pathLength=\"1\" d=\"m8.9 12 2.1 2.1 4.2-4.3\"/>\n    </svg>\n  );\n}\n\nexport default MotionShieldCheck;\n"
+    }
+  ],
+  "meta": {
+    "tier": "free",
+    "category": "auth-security",
+    "categoryName": "Auth & Security",
+    "tags": [
+      "shield",
+      "check",
+      "security",
+      "protection",
+      "verified",
+      "safe",
+      "trust",
+      "guard"
+    ],
+    "motion": "The shield draws, pulses for protection and the check mark lands inside.",
+    "component": "MotionShieldCheck"
+  }
+}

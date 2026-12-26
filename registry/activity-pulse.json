@@ -1,0 +1,41 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "activity-pulse",
+  "type": "registry:ui",
+  "title": "MotionActivityPulse — Activity Pulse",
+  "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The heartbeat trace sweeps across the line, then the pulse hits twice.",
+  "author": "CS Crisp Studio",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [],
+  "categories": [
+    "motion-icons",
+    "analytics-charts"
+  ],
+  "files": [
+    {
+      "path": "src/react/activity-pulse.tsx",
+      "type": "registry:ui",
+      "target": "components/motion-icons/activity-pulse.tsx",
+      "content": "import type { SVGProps } from 'react';\n\n/** Available with every license — one of the 15 free Crisp Motion Icons. */\nexport interface MotionActivityPulseProps extends Omit<SVGProps<SVGSVGElement>, 'children' | 'viewBox'> {\n  /** Rendered width and height in pixels (default 24). */\n  size?: number | string;\n  /** Stroke width on the 24×24 grid (default 1.5). */\n  strokeWidth?: number;\n  /** \"hover\" plays the motion while hovered; \"loop\" plays it continuously. */\n  trigger?: 'hover' | 'loop';\n}\n\nconst css = `.cmi-activity-pulse .cmi-s0{transform-box:view-box;transform-origin:10px 12px;stroke-dasharray:1}\n.cmi-activity-pulse:hover .cmi-s0,.cmi-activity-pulse[data-motion=loop] .cmi-s0{animation:cmi-activity-pulse-beat 1.8s cubic-bezier(.22,1,.36,1) 0s infinite normal both}\n@keyframes cmi-activity-pulse-beat{0%{stroke-dashoffset:1;transform:scale(1)}40%{stroke-dashoffset:0;transform:scale(1)}46%{transform:scale(1.06)}52%{transform:scale(1)}58%{transform:scale(1.05)}66%,100%{stroke-dashoffset:0;transform:scale(1)}}\n@media (prefers-reduced-motion:reduce){.cmi-activity-pulse *{animation:none!important}}`;\n\n/**\n * Activity Pulse — The heartbeat trace sweeps across the line, then the pulse hits twice.\n */\nexport function MotionActivityPulse({ size = 24, strokeWidth = 1.5, trigger = 'hover', className, ...props }: MotionActivityPulseProps) {\n  const labelled = Boolean(props['aria-label'] || props['aria-labelledby']);\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      className={['cmi', 'cmi-activity-pulse', className].filter(Boolean).join(' ')}\n      data-motion={trigger}\n      aria-hidden={labelled ? undefined : true}\n      {...props}\n    >\n      <style>{css}</style>\n      <path className=\"cmi-s0\" pathLength=\"1\" d=\"M2.6 12h3.7l2.4-6.2 4.2 12.4 2.6-6.2h5.9\"/>\n    </svg>\n  );\n}\n\nexport default MotionActivityPulse;\n"
+    }
+  ],
+  "meta": {
+    "tier": "free",
+    "category": "analytics-charts",
+    "categoryName": "Analytics & Charts",
+    "tags": [
+      "activity",
+      "pulse",
+      "heartbeat",
+      "monitor",
+      "analytics",
+      "status",
+      "health",
+      "waveform"
+    ],
+    "motion": "The heartbeat trace sweeps across the line, then the pulse hits twice.",
+    "component": "MotionActivityPulse"
+  }
+}

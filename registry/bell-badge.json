@@ -1,0 +1,41 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bell-badge",
+  "type": "registry:ui",
+  "title": "MotionBellBadge — Bell Badge",
+  "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The bell rings on its crown, the clapper swings and the badge pops.",
+  "author": "CS Crisp Studio",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [],
+  "categories": [
+    "motion-icons",
+    "team-collab"
+  ],
+  "files": [
+    {
+      "path": "src/react/bell-badge.tsx",
+      "type": "registry:ui",
+      "target": "components/motion-icons/bell-badge.tsx",
+      "content": "import type { SVGProps } from 'react';\n\n/** Available with every license — one of the 15 free Crisp Motion Icons. */\nexport interface MotionBellBadgeProps extends Omit<SVGProps<SVGSVGElement>, 'children' | 'viewBox'> {\n  /** Rendered width and height in pixels (default 24). */\n  size?: number | string;\n  /** Stroke width on the 24×24 grid (default 1.5). */\n  strokeWidth?: number;\n  /** \"hover\" plays the motion while hovered; \"loop\" plays it continuously. */\n  trigger?: 'hover' | 'loop';\n}\n\nconst css = `.cmi-bell-badge .cmi-s0{transform-box:view-box;transform-origin:12px 4.5px}\n.cmi-bell-badge .cmi-s1{transform-box:view-box;transform-origin:12px 18.5px}\n.cmi-bell-badge .cmi-s2{transform-box:view-box;transform-origin:18.9px 5.1px}\n.cmi-bell-badge:hover .cmi-s0,.cmi-bell-badge[data-motion=loop] .cmi-s0{animation:cmi-bell-badge-ring 1.8s cubic-bezier(.45,.05,.25,1) 0s infinite normal}\n.cmi-bell-badge:hover .cmi-s1,.cmi-bell-badge[data-motion=loop] .cmi-s1{animation:cmi-bell-badge-clap 1.8s cubic-bezier(.45,.05,.25,1) 0.04s infinite normal}\n.cmi-bell-badge:hover .cmi-s2,.cmi-bell-badge[data-motion=loop] .cmi-s2{animation:cmi-bell-badge-badge 1.8s cubic-bezier(.22,1,.36,1) 0s infinite normal}\n@keyframes cmi-bell-badge-ring{0%{transform:rotate(0)}12%{transform:rotate(14deg)}26%{transform:rotate(-12deg)}40%{transform:rotate(9deg)}54%{transform:rotate(-6deg)}68%{transform:rotate(3deg)}80%{transform:rotate(-1deg)}90%,100%{transform:rotate(0)}}\n@keyframes cmi-bell-badge-clap{0%,10%{transform:rotate(0)}24%{transform:rotate(-10deg)}40%{transform:rotate(8deg)}56%{transform:rotate(-5deg)}70%,100%{transform:rotate(0)}}\n@keyframes cmi-bell-badge-badge{0%,20%{transform:scale(1)}32%{transform:scale(1.45)}48%{transform:scale(.95)}62%{transform:scale(1.15)}76%,100%{transform:scale(1)}}\n@media (prefers-reduced-motion:reduce){.cmi-bell-badge *{animation:none!important}}`;\n\n/**\n * Bell Badge — The bell rings on its crown, the clapper swings and the badge pops.\n */\nexport function MotionBellBadge({ size = 24, strokeWidth = 1.5, trigger = 'hover', className, ...props }: MotionBellBadgeProps) {\n  const labelled = Boolean(props['aria-label'] || props['aria-labelledby']);\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      className={['cmi', 'cmi-bell-badge', className].filter(Boolean).join(' ')}\n      data-motion={trigger}\n      aria-hidden={labelled ? undefined : true}\n      {...props}\n    >\n      <style>{css}</style>\n      <path className=\"cmi-s0\" d=\"M4 18.5c1.15-1.3 1.9-3.5 1.9-8.6a5.3 5.3 0 0 1 10.6 0c0 5.1.75 7.3 1.9 8.6Z\"/>\n      <path className=\"cmi-s1\" d=\"M9.3 19.7a2.1 2.1 0 0 0 3.8 0\"/>\n      <circle className=\"cmi-s2\" cx=\"18.9\" cy=\"5.1\" r=\"2.3\"/>\n    </svg>\n  );\n}\n\nexport default MotionBellBadge;\n"
+    }
+  ],
+  "meta": {
+    "tier": "free",
+    "category": "team-collab",
+    "categoryName": "Team & Collaboration",
+    "tags": [
+      "bell",
+      "notification",
+      "badge",
+      "alert",
+      "reminder",
+      "new",
+      "ring",
+      "notice"
+    ],
+    "motion": "The bell rings on its crown, the clapper swings and the badge pops.",
+    "component": "MotionBellBadge"
+  }
+}

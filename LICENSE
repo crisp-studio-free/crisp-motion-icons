@@ -1,0 +1,48 @@
+Crisp Motion Icons — Commercial License
+Copyright (c) 2026 CS Crisp Studio (Boseok Park). All rights reserved.
+
+This pack and its documentation (the "Pack") are proprietary. They are
+licensed, not sold.
+
+1. Permitted use
+   - With a paid license (the Polar receipt and its CMIC-… key), you may use
+     the 60 animated icons — SVG files, React and Vue components, shadcn
+     registry files, CLI and MCP server — in any number of personal and
+     commercial products, websites, apps and client projects, worldwide,
+     without a time limit.
+   - The 15 icons marked "free" may be used for personal and commercial work
+     under the same terms, with or without a purchase.
+   - You may modify the icons and components for your own products. Edited
+     files are covered by this license together with your product.
+
+2. Restrictions
+   - You may not resell, sublicense, rent or redistribute the Pack, modified
+     or unmodified, as an icon pack, icon library, icon set, template pack,
+     registry, MCP server or other developer asset in which the icons are the
+     product or a primary feature.
+   - You may not share your license key or the ZIP outside the organisation
+     that purchased it, and you may not remove or bypass the license checks.
+   - You may not claim authorship of the icons or use the Crisp Motion Icons
+     or CS Crisp Studio names to endorse a derived product.
+
+3. License keys
+   A key (CMIC-…) activates the MCP server on up to 5 devices. You can
+   release a device yourself with `node mcp/server.mjs --deactivate` or in
+   the Polar customer portal. Keys never expire.
+
+4. Third-party components
+   The bundled MCP server includes the Model Context Protocol SDK and Zod.
+   Their open-source license notices remain with their authors.
+
+5. No warranty
+   THE PACK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE PACK OR THE USE OF THE PACK.
+
+6. Termination
+   This license ends if you breach any of its terms. On termination you must
+   stop using the Pack and remove all copies.
+
+Contact: https://crisp-studio-hub.pages.dev/ · a27685608@gmail.com

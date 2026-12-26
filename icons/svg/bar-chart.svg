@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="cmi cmi-bar-chart" data-motion="hover" role="img" aria-label="Bar Chart animated icon">
+<style>
+.cmi-bar-chart .cmi-s0{transform-box:view-box;transform-origin:6.4px 20px}
+.cmi-bar-chart .cmi-s1{transform-box:view-box;transform-origin:12px 20px}
+.cmi-bar-chart .cmi-s2{transform-box:view-box;transform-origin:17.6px 20px}
+.cmi-bar-chart:hover .cmi-s0,.cmi-bar-chart[data-motion=loop] .cmi-s0{animation:cmi-bar-chart-rise 1.5s cubic-bezier(.34,1.4,.5,1) 0s infinite normal both}
+.cmi-bar-chart:hover .cmi-s1,.cmi-bar-chart[data-motion=loop] .cmi-s1{animation:cmi-bar-chart-rise 1.5s cubic-bezier(.34,1.4,.5,1) 0.14s infinite normal both}
+.cmi-bar-chart:hover .cmi-s2,.cmi-bar-chart[data-motion=loop] .cmi-s2{animation:cmi-bar-chart-rise 1.5s cubic-bezier(.34,1.4,.5,1) 0.28s infinite normal both}
+@keyframes cmi-bar-chart-rise{0%{transform:scaleY(.14)}55%{transform:scaleY(1.1)}78%,100%{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.cmi-bar-chart *{animation:none!important}}
+</style>
+<rect class="cmi-s0" x="4.6" y="12.5" width="3.6" height="7.5" rx="1.1"/>
+<rect class="cmi-s1" x="10.2" y="8.5" width="3.6" height="11.5" rx="1.1"/>
+<rect class="cmi-s2" x="15.8" y="4" width="3.6" height="16" rx="1.1"/>
+</svg>

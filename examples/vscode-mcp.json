@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "crisp-motion-icons": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${userHome}/crisp-motion-icons/mcp/server.mjs"
+      ],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "wallet",
+  "type": "registry:ui",
+  "title": "MotionWallet — Wallet",
+  "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The card pocket slides out of the wallet and the clasp pops.",
+  "author": "CS Crisp Studio",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [],
+  "categories": [
+    "motion-icons",
+    "billing-payments"
+  ],
+  "files": [
+    {
+      "path": "src/react/wallet.tsx",
+      "type": "registry:ui",
+      "target": "components/motion-icons/wallet.tsx",
+      "content": "import type { SVGProps } from 'react';\n\n/** Available with every license — one of the 15 free Crisp Motion Icons. */\nexport interface MotionWalletProps extends Omit<SVGProps<SVGSVGElement>, 'children' | 'viewBox'> {\n  /** Rendered width and height in pixels (default 24). */\n  size?: number | string;\n  /** Stroke width on the 24×24 grid (default 1.5). */\n  strokeWidth?: number;\n  /** \"hover\" plays the motion while hovered; \"loop\" plays it continuously. */\n  trigger?: 'hover' | 'loop';\n}\n\nconst css = `.cmi-wallet .cmi-s2{transform-box:view-box;transform-origin:16.7px 12px}\n.cmi-wallet:hover .cmi-s1,.cmi-wallet[data-motion=loop] .cmi-s1{animation:cmi-wallet-open 2s cubic-bezier(.45,.05,.25,1) 0s infinite normal}\n.cmi-wallet:hover .cmi-s2,.cmi-wallet[data-motion=loop] .cmi-s2{animation:cmi-wallet-clasp 2s cubic-bezier(.22,1,.36,1) 0s infinite normal}\n@keyframes cmi-wallet-open{0%{transform:translateX(0)}25%{transform:translateX(1.6px)}50%{transform:translateX(1.6px)}70%{transform:translateX(-.3px)}85%,100%{transform:translateX(0)}}\n@keyframes cmi-wallet-clasp{0%,20%{transform:scale(1)}35%{transform:scale(1.5)}50%{transform:scale(1.2)}65%,100%{transform:scale(1)}}\n@media (prefers-reduced-motion:reduce){.cmi-wallet *{animation:none!important}}`;\n\n/**\n * Wallet — The card pocket slides out of the wallet and the clasp pops.\n */\nexport function MotionWallet({ size = 24, strokeWidth = 1.5, trigger = 'hover', className, ...props }: MotionWalletProps) {\n  const labelled = Boolean(props['aria-label'] || props['aria-labelledby']);\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      className={['cmi', 'cmi-wallet', className].filter(Boolean).join(' ')}\n      data-motion={trigger}\n      aria-hidden={labelled ? undefined : true}\n      {...props}\n    >\n      <style>{css}</style>\n      <path className=\"cmi-s0\" d=\"M19 8V6a2 2 0 0 0-2-2H5.5A2.5 2.5 0 0 0 3 6.5v11A2.5 2.5 0 0 0 5.5 20H17a2 2 0 0 0 2-2v-2\"/>\n      <path className=\"cmi-s1\" d=\"M13.2 8.5h6.5a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-1.5 1.5h-6.5A1.5 1.5 0 0 1 11.7 14v-4a1.5 1.5 0 0 1 1.5-1.5Z\"/>\n      <circle className=\"cmi-s2\" cx=\"16.7\" cy=\"12\" r=\"0.9\"/>\n    </svg>\n  );\n}\n\nexport default MotionWallet;\n"
+    }
+  ],
+  "meta": {
+    "tier": "free",
+    "category": "billing-payments",
+    "categoryName": "Billing & Payments",
+    "tags": [
+      "wallet",
+      "payment",
+      "finance",
+      "money",
+      "balance",
+      "cash",
+      "pocket",
+      "billing"
+    ],
+    "motion": "The card pocket slides out of the wallet and the clasp pops.",
+    "component": "MotionWallet"
+  }
+}

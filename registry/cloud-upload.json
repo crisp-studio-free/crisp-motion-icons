@@ -1,0 +1,41 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "cloud-upload",
+  "type": "registry:ui",
+  "title": "MotionCloudUpload — Cloud Upload",
+  "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The arrow lifts up out of the cloud, fades, and starts again.",
+  "author": "CS Crisp Studio",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [],
+  "categories": [
+    "motion-icons",
+    "cloud-devops"
+  ],
+  "files": [
+    {
+      "path": "src/react/cloud-upload.tsx",
+      "type": "registry:ui",
+      "target": "components/motion-icons/cloud-upload.tsx",
+      "content": "import type { SVGProps } from 'react';\n\n/** Available with every license — one of the 15 free Crisp Motion Icons. */\nexport interface MotionCloudUploadProps extends Omit<SVGProps<SVGSVGElement>, 'children' | 'viewBox'> {\n  /** Rendered width and height in pixels (default 24). */\n  size?: number | string;\n  /** Stroke width on the 24×24 grid (default 1.5). */\n  strokeWidth?: number;\n  /** \"hover\" plays the motion while hovered; \"loop\" plays it continuously. */\n  trigger?: 'hover' | 'loop';\n}\n\nconst css = `.cmi-cloud-upload:hover .cmi-s0,.cmi-cloud-upload[data-motion=loop] .cmi-s0{animation:cmi-cloud-upload-bob 1.8s cubic-bezier(.45,.05,.25,1) 0s infinite normal}\n.cmi-cloud-upload:hover .cmi-s1,.cmi-cloud-upload[data-motion=loop] .cmi-s1{animation:cmi-cloud-upload-rise 1.8s cubic-bezier(.22,1,.36,1) 0s infinite normal}\n.cmi-cloud-upload:hover .cmi-s2,.cmi-cloud-upload[data-motion=loop] .cmi-s2{animation:cmi-cloud-upload-rise 1.8s cubic-bezier(.22,1,.36,1) 0s infinite normal}\n@keyframes cmi-cloud-upload-bob{0%{transform:translateY(0)}50%{transform:translateY(.6px)}100%{transform:translateY(0)}}\n@keyframes cmi-cloud-upload-rise{0%{transform:translateY(1.6px);opacity:0}25%{transform:translateY(0);opacity:1}60%{transform:translateY(-1.8px);opacity:1}80%{transform:translateY(-2.6px);opacity:0}100%{transform:translateY(1.6px);opacity:0}}\n@media (prefers-reduced-motion:reduce){.cmi-cloud-upload *{animation:none!important}}`;\n\n/**\n * Cloud Upload — The arrow lifts up out of the cloud, fades, and starts again.\n */\nexport function MotionCloudUpload({ size = 24, strokeWidth = 1.5, trigger = 'hover', className, ...props }: MotionCloudUploadProps) {\n  const labelled = Boolean(props['aria-label'] || props['aria-labelledby']);\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      className={['cmi', 'cmi-cloud-upload', className].filter(Boolean).join(' ')}\n      data-motion={trigger}\n      aria-hidden={labelled ? undefined : true}\n      {...props}\n    >\n      <style>{css}</style>\n      <path className=\"cmi-s0\" d=\"M7.7 19h8.9a3.8 3.8 0 0 0 .99-7.47 6 6 0 0 0-11.99-.29 4.2 4.2 0 0 0 2.1 7.76Z\"/>\n      <path className=\"cmi-s1\" d=\"M12 15.2v-4.6\"/>\n      <path className=\"cmi-s2\" d=\"m9.6 12.7 2.4-2.4 2.4 2.4\"/>\n    </svg>\n  );\n}\n\nexport default MotionCloudUpload;\n"
+    }
+  ],
+  "meta": {
+    "tier": "free",
+    "category": "cloud-devops",
+    "categoryName": "Cloud & DevOps",
+    "tags": [
+      "cloud upload",
+      "upload",
+      "cloud",
+      "storage",
+      "backup",
+      "sync",
+      "transfer",
+      "arrow up"
+    ],
+    "motion": "The arrow lifts up out of the cloud, fades, and starts again.",
+    "component": "MotionCloudUpload"
+  }
+}

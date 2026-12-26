@@ -1,0 +1,607 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "crisp-motion-icons",
+  "homepage": "https://crisp-studio-hub.pages.dev/",
+  "items": [
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "bar-chart",
+      "type": "registry:ui",
+      "title": "MotionBarChart — Bar Chart",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): Three bars rise from the baseline one after another and settle.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "analytics-charts"
+      ],
+      "files": [
+        {
+          "path": "src/react/bar-chart.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/bar-chart.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "analytics-charts",
+        "categoryName": "Analytics & Charts",
+        "tags": [
+          "bar chart",
+          "chart",
+          "analytics",
+          "statistics",
+          "data",
+          "graph",
+          "dashboard",
+          "metrics"
+        ],
+        "motion": "Three bars rise from the baseline one after another and settle.",
+        "component": "MotionBarChart"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "trending-up",
+      "type": "registry:ui",
+      "title": "MotionTrendingUp — Trending Up",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The zigzag line draws left to right and the arrowhead kicks upward.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "analytics-charts"
+      ],
+      "files": [
+        {
+          "path": "src/react/trending-up.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/trending-up.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "analytics-charts",
+        "categoryName": "Analytics & Charts",
+        "tags": [
+          "trending up",
+          "growth",
+          "increase",
+          "arrow",
+          "analytics",
+          "performance",
+          "success",
+          "progress"
+        ],
+        "motion": "The zigzag line draws left to right and the arrowhead kicks upward.",
+        "component": "MotionTrendingUp"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "activity-pulse",
+      "type": "registry:ui",
+      "title": "MotionActivityPulse — Activity Pulse",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The heartbeat trace sweeps across the line, then the pulse hits twice.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "analytics-charts"
+      ],
+      "files": [
+        {
+          "path": "src/react/activity-pulse.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/activity-pulse.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "analytics-charts",
+        "categoryName": "Analytics & Charts",
+        "tags": [
+          "activity",
+          "pulse",
+          "heartbeat",
+          "monitor",
+          "analytics",
+          "status",
+          "health",
+          "waveform"
+        ],
+        "motion": "The heartbeat trace sweeps across the line, then the pulse hits twice.",
+        "component": "MotionActivityPulse"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "credit-card",
+      "type": "registry:ui",
+      "title": "MotionCreditCard — Credit Card",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The card dips, springs back and a highlight sweeps along its stripe.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "billing-payments"
+      ],
+      "files": [
+        {
+          "path": "src/react/credit-card.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/credit-card.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "billing-payments",
+        "categoryName": "Billing & Payments",
+        "tags": [
+          "credit card",
+          "payment",
+          "card",
+          "billing",
+          "checkout",
+          "finance",
+          "pay",
+          "banking"
+        ],
+        "motion": "The card dips, springs back and a highlight sweeps along its stripe.",
+        "component": "MotionCreditCard"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "wallet",
+      "type": "registry:ui",
+      "title": "MotionWallet — Wallet",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The card pocket slides out of the wallet and the clasp pops.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "billing-payments"
+      ],
+      "files": [
+        {
+          "path": "src/react/wallet.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/wallet.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "billing-payments",
+        "categoryName": "Billing & Payments",
+        "tags": [
+          "wallet",
+          "payment",
+          "finance",
+          "money",
+          "balance",
+          "cash",
+          "pocket",
+          "billing"
+        ],
+        "motion": "The card pocket slides out of the wallet and the clasp pops.",
+        "component": "MotionWallet"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "coins-stack",
+      "type": "registry:ui",
+      "title": "MotionCoinsStack — Coins Stack",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The back coin drops into place and the front coin flips on its edge.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "billing-payments"
+      ],
+      "files": [
+        {
+          "path": "src/react/coins-stack.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/coins-stack.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "billing-payments",
+        "categoryName": "Billing & Payments",
+        "tags": [
+          "coins",
+          "money",
+          "stack",
+          "currency",
+          "finance",
+          "savings",
+          "payment",
+          "cash"
+        ],
+        "motion": "The back coin drops into place and the front coin flips on its edge.",
+        "component": "MotionCoinsStack"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "shield-check",
+      "type": "registry:ui",
+      "title": "MotionShieldCheck — Shield Check",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The shield draws, pulses for protection and the check mark lands inside.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "auth-security"
+      ],
+      "files": [
+        {
+          "path": "src/react/shield-check.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/shield-check.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "auth-security",
+        "categoryName": "Auth & Security",
+        "tags": [
+          "shield",
+          "check",
+          "security",
+          "protection",
+          "verified",
+          "safe",
+          "trust",
+          "guard"
+        ],
+        "motion": "The shield draws, pulses for protection and the check mark lands inside.",
+        "component": "MotionShieldCheck"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "lock",
+      "type": "registry:ui",
+      "title": "MotionLock — Lock",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The shackle snaps down into the body and the keyhole blinks.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "auth-security"
+      ],
+      "files": [
+        {
+          "path": "src/react/lock.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/lock.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "auth-security",
+        "categoryName": "Auth & Security",
+        "tags": [
+          "lock",
+          "padlock",
+          "security",
+          "password",
+          "private",
+          "secure",
+          "access",
+          "privacy"
+        ],
+        "motion": "The shackle snaps down into the body and the keyhole blinks.",
+        "component": "MotionLock"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "key",
+      "type": "registry:ui",
+      "title": "MotionKey — Key",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The key turns on its bow as if opening a lock and springs back.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "auth-security"
+      ],
+      "files": [
+        {
+          "path": "src/react/key.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/key.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "auth-security",
+        "categoryName": "Auth & Security",
+        "tags": [
+          "key",
+          "password",
+          "access",
+          "login",
+          "security",
+          "unlock",
+          "credential",
+          "passkey"
+        ],
+        "motion": "The key turns on its bow as if opening a lock and springs back.",
+        "component": "MotionKey"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "cloud-upload",
+      "type": "registry:ui",
+      "title": "MotionCloudUpload — Cloud Upload",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The arrow lifts up out of the cloud, fades, and starts again.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "cloud-devops"
+      ],
+      "files": [
+        {
+          "path": "src/react/cloud-upload.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/cloud-upload.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "cloud-devops",
+        "categoryName": "Cloud & DevOps",
+        "tags": [
+          "cloud upload",
+          "upload",
+          "cloud",
+          "storage",
+          "backup",
+          "sync",
+          "transfer",
+          "arrow up"
+        ],
+        "motion": "The arrow lifts up out of the cloud, fades, and starts again.",
+        "component": "MotionCloudUpload"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "terminal",
+      "type": "registry:ui",
+      "title": "MotionTerminal — Terminal",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The window draws in, the prompt is typed and the cursor blinks.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "cloud-devops"
+      ],
+      "files": [
+        {
+          "path": "src/react/terminal.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/terminal.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "cloud-devops",
+        "categoryName": "Cloud & DevOps",
+        "tags": [
+          "terminal",
+          "command",
+          "cli",
+          "console",
+          "shell",
+          "code",
+          "developer",
+          "prompt"
+        ],
+        "motion": "The window draws in, the prompt is typed and the cursor blinks.",
+        "component": "MotionTerminal"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "sparkles",
+      "type": "registry:ui",
+      "title": "MotionSparkles — Sparkles",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The four sparkles twinkle at different beats, largest first.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "ai-automation"
+      ],
+      "files": [
+        {
+          "path": "src/react/sparkles.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/sparkles.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "ai-automation",
+        "categoryName": "AI & Automation",
+        "tags": [
+          "sparkles",
+          "ai",
+          "magic",
+          "shine",
+          "stars",
+          "generative",
+          "new",
+          "highlight"
+        ],
+        "motion": "The four sparkles twinkle at different beats, largest first.",
+        "component": "MotionSparkles"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "lightning-bolt",
+      "type": "registry:ui",
+      "title": "MotionLightningBolt — Lightning Bolt",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The bolt strikes with a fast flicker and a recoil.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "ai-automation"
+      ],
+      "files": [
+        {
+          "path": "src/react/lightning-bolt.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/lightning-bolt.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "ai-automation",
+        "categoryName": "AI & Automation",
+        "tags": [
+          "lightning",
+          "bolt",
+          "power",
+          "speed",
+          "energy",
+          "flash",
+          "fast",
+          "electricity"
+        ],
+        "motion": "The bolt strikes with a fast flicker and a recoil.",
+        "component": "MotionLightningBolt"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "message-square",
+      "type": "registry:ui",
+      "title": "MotionMessageSquare — Message Square",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The bubble floats in with a bounce and its two lines are written.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "team-collab"
+      ],
+      "files": [
+        {
+          "path": "src/react/message-square.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/message-square.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "team-collab",
+        "categoryName": "Team & Collaboration",
+        "tags": [
+          "message",
+          "chat",
+          "comment",
+          "bubble",
+          "conversation",
+          "support",
+          "communication",
+          "text"
+        ],
+        "motion": "The bubble floats in with a bounce and its two lines are written.",
+        "component": "MotionMessageSquare"
+      }
+    },
+    {
+      "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+      "name": "bell-badge",
+      "type": "registry:ui",
+      "title": "MotionBellBadge — Bell Badge",
+      "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The bell rings on its crown, the clapper swings and the badge pops.",
+      "author": "CS Crisp Studio",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "categories": [
+        "motion-icons",
+        "team-collab"
+      ],
+      "files": [
+        {
+          "path": "src/react/bell-badge.tsx",
+          "type": "registry:ui",
+          "target": "components/motion-icons/bell-badge.tsx"
+        }
+      ],
+      "meta": {
+        "tier": "free",
+        "category": "team-collab",
+        "categoryName": "Team & Collaboration",
+        "tags": [
+          "bell",
+          "notification",
+          "badge",
+          "alert",
+          "reminder",
+          "new",
+          "ring",
+          "notice"
+        ],
+        "motion": "The bell rings on its crown, the clapper swings and the badge pops.",
+        "component": "MotionBellBadge"
+      }
+    }
+  ]
+}

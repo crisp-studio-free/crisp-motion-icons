@@ -1,0 +1,41 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "terminal",
+  "type": "registry:ui",
+  "title": "MotionTerminal — Terminal",
+  "description": "Animated line icon (24×24, 1.5px stroke, pure CSS keyframes): The window draws in, the prompt is typed and the cursor blinks.",
+  "author": "CS Crisp Studio",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [],
+  "categories": [
+    "motion-icons",
+    "cloud-devops"
+  ],
+  "files": [
+    {
+      "path": "src/react/terminal.tsx",
+      "type": "registry:ui",
+      "target": "components/motion-icons/terminal.tsx",
+      "content": "import type { SVGProps } from 'react';\n\n/** Available with every license — one of the 15 free Crisp Motion Icons. */\nexport interface MotionTerminalProps extends Omit<SVGProps<SVGSVGElement>, 'children' | 'viewBox'> {\n  /** Rendered width and height in pixels (default 24). */\n  size?: number | string;\n  /** Stroke width on the 24×24 grid (default 1.5). */\n  strokeWidth?: number;\n  /** \"hover\" plays the motion while hovered; \"loop\" plays it continuously. */\n  trigger?: 'hover' | 'loop';\n}\n\nconst css = `.cmi-terminal .cmi-s0{stroke-dasharray:1}\n.cmi-terminal .cmi-s1{stroke-dasharray:1}\n.cmi-terminal:hover .cmi-s0,.cmi-terminal[data-motion=loop] .cmi-s0{animation:cmi-terminal-window 2.2s cubic-bezier(.22,1,.36,1) 0s infinite normal both}\n.cmi-terminal:hover .cmi-s1,.cmi-terminal[data-motion=loop] .cmi-s1{animation:cmi-terminal-type 2.2s cubic-bezier(.22,1,.36,1) 0s infinite normal both}\n.cmi-terminal:hover .cmi-s2,.cmi-terminal[data-motion=loop] .cmi-s2{animation:cmi-terminal-cursor 1.4s steps(1,end) 0s infinite normal}\n@keyframes cmi-terminal-window{0%{stroke-dashoffset:1}22%{stroke-dashoffset:.45}36%,100%{stroke-dashoffset:0}}\n@keyframes cmi-terminal-type{0%{stroke-dashoffset:1;transform:translateX(0)}25%{stroke-dashoffset:0;transform:translateX(0)}60%,100%{stroke-dashoffset:0;transform:translateX(0)}}\n@keyframes cmi-terminal-cursor{0%,100%{opacity:1}25%{opacity:1}30%{opacity:0}40%{opacity:1}50%{opacity:0}60%{opacity:1}70%{opacity:0}80%{opacity:1}}\n@media (prefers-reduced-motion:reduce){.cmi-terminal *{animation:none!important}}`;\n\n/**\n * Terminal — The window draws in, the prompt is typed and the cursor blinks.\n */\nexport function MotionTerminal({ size = 24, strokeWidth = 1.5, trigger = 'hover', className, ...props }: MotionTerminalProps) {\n  const labelled = Boolean(props['aria-label'] || props['aria-labelledby']);\n  return (\n    <svg\n      xmlns=\"http://www.w3.org/2000/svg\"\n      width={size}\n      height={size}\n      viewBox=\"0 0 24 24\"\n      fill=\"none\"\n      stroke=\"currentColor\"\n      strokeWidth={strokeWidth}\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      className={['cmi', 'cmi-terminal', className].filter(Boolean).join(' ')}\n      data-motion={trigger}\n      aria-hidden={labelled ? undefined : true}\n      {...props}\n    >\n      <style>{css}</style>\n      <rect className=\"cmi-s0\" pathLength=\"1\" x=\"3\" y=\"4.5\" width=\"18\" height=\"15\" rx=\"2.8\"/>\n      <path className=\"cmi-s1\" pathLength=\"1\" d=\"m7.2 9.8 2.8 2.7-2.8 2.7\"/>\n      <path className=\"cmi-s2\" d=\"M12.4 15.2h4.4\"/>\n    </svg>\n  );\n}\n\nexport default MotionTerminal;\n"
+    }
+  ],
+  "meta": {
+    "tier": "free",
+    "category": "cloud-devops",
+    "categoryName": "Cloud & DevOps",
+    "tags": [
+      "terminal",
+      "command",
+      "cli",
+      "console",
+      "shell",
+      "code",
+      "developer",
+      "prompt"
+    ],
+    "motion": "The window draws in, the prompt is typed and the cursor blinks.",
+    "component": "MotionTerminal"
+  }
+}
